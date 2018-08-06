@@ -12,7 +12,7 @@ Input: s1 = "abc", s2 = "def"
 Output: false
 
 ```
-Given a matrix of_ m x n_ elements (m rows, n columns), return all elements of the matrix in spiral order.
+Given a matrix of m x n elements (m rows, n columns), return all elements of the matrix in spiral order.
 ```
 Example :
 
@@ -23,3 +23,4 @@ Input:
  [ 7, 8, 9 ]
 ]
 Output: [1,2,3,6,9,8,7,4,5]
+```
