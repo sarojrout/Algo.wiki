@@ -32,3 +32,11 @@ Example:
 Input: [0,1,0,2,5,0,0,6,8]
 Output: [1,2,5,6,8,0,0,0,0]
 ```
+Find a pair of numbers fro an array whose sum is equal to the target which is also present in that array
+
+```
+Example:
+
+Input: [3,4,6,7,8,9,14], target = 14
+Output: [6,8]
+```
