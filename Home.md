@@ -4,11 +4,11 @@ Given two strings s and t , write a function to determine if t is an anagram of 
 
 Example 1:
 
-Input: s = "anagram", t = "nagaram"
+Input: s = "abcde", t = "dcbae"
 Output: true
 Example 2:
 
-Input: s = "rat", t = "car"
+Input: s = "abc", t = "def"
 Output: false
 
 ```
