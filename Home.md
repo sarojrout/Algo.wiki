@@ -1,6 +1,6 @@
 Welcome to the Algo wiki!
 ```
-Given two strings s1 and s2 , write a function to determine if s2 is an anagram of s1.
+Given two strings s1 and s2, write a function to find if s2 is an anagram of s1.
 
 Example 1:
 
