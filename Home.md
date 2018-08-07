@@ -40,3 +40,16 @@ Example:
 Input: [3,4,6,7,8,9,14], target = 14
 Output: [6,8]
 ```
+Given two sequences, find the length of longest subsequence present in both of them
+```
+Example 1:
+
+Input: s1="AGGTAB", s2="GXTXAYB" 
+Output: 4
+
+Example 2:
+
+Input: s1="ABGTYE", s2="AGDYRP" 
+Output: 3
+
+```
