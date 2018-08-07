@@ -8,7 +8,7 @@ Input: s1 = "abcde", s2 = "dcbae"
 Output: true
 ```
 Example 2:
-
+```
 Input: s1 = "abc", s2 = "def"
 Output: false
 
