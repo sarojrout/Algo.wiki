@@ -59,3 +59,10 @@ Input: s1="ABGTYE", s2="AGDYRP"
 Output: 3
 
 ```
+Write a program to print all the LEADERS in the array. 
+Note - An element is leader if it is greater than all the elements to its right side. And the rightmost element is always a leader.
+Example: 
+```
+input: [16, 15, 4, 3, 14, 2,7], 
+Output: [16, 15, 14, 7]
+```
