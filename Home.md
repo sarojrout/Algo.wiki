@@ -1,9 +1,9 @@
 Welcome to the Algo wiki!
-```
+
 Given two strings s1 and s2, write a function to find if s2 is an anagram of s1.
 
 Example 1:
-
+```
 Input: s1 = "abcde", s2 = "dcbae"
 Output: true
 Example 2:
@@ -13,9 +13,9 @@ Output: false
 
 ```
 Given a matrix of m x n elements (m rows, n columns), return all elements of the matrix in spiral order.
-```
-Example :
 
+Example :
+```
 Input:
 [
  [ 1, 2, 3 ],
@@ -26,29 +26,34 @@ Output: [1,2,3,6,9,8,7,4,5]
 ```
 
 Given an array nums, write a function to move all 0's to the end of it while maintaining the relative order of the non-zero elements.
-```
+
 Example:
+```
+
 
 Input: [0,1,0,2,5,0,0,6,8]
 Output: [1,2,5,6,8,0,0,0,0]
 ```
 Find a pair of numbers fro an array whose sum is equal to the target which is also present in that array
 
-```
 Example:
+```
+
 
 Input: [3,4,6,7,8,9,14], target = 14
 Output: [6,8]
 ```
 Given two sequences, find the length of longest subsequence present in both of them
-```
+
 Example 1:
+```
+
 
 Input: s1="AGGTAB", s2="GXTXAYB" 
 Output: 4
-
+```
 Example 2:
-
+```
 Input: s1="ABGTYE", s2="AGDYRP" 
 Output: 3
 
