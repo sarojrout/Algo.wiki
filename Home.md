@@ -77,3 +77,8 @@ Output: 25
 
 ### Given a linked list, determine if it has a cycle in it.
 
+# Example:
+```
+input: [5->4->6->7->6]
+output: [5->4->6->7]
+```
