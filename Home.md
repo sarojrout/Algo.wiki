@@ -82,3 +82,10 @@ Output: 25
 input: [5->4->6->7->6]
 output: [5->4->6->7]
 ```
+### Reverse a Linked List
+
+# Example
+```
+input: [4->5->6->7]
+output: [7->6->5->4]
+```
