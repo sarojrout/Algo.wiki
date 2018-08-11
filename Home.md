@@ -117,8 +117,12 @@ Input: ["a","aa","aaa","aaaa"]
 Output: 0 
 Explanation: No such pair of words.
 ```
-### Check for balanced parentheses in an expression
+# Binary Search
+Search a number from a sorted array
 
-Given a string containing just the characters '(', ')', '{', '}', '[' and ']', determine if the input string is valid.
+### Example:
+```
+input: [1,2,4,5,6,7], target = 5
+output:[3]
+```
 
-The brackets must close in the correct order, "()" and "()[]{}" are all valid but "(]" and "([)]" are not.
