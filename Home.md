@@ -67,3 +67,9 @@ Example:
 input: [16, 15, 4, 3, 14, 2,7], 
 Output: [16, 15, 14, 7]
 ```
+Find the maximum difference in an array
+Example:
+```
+input: [12, 27, 3, 2, 6, 4]
+Output: 25
+```
