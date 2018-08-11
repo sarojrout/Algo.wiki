@@ -2,7 +2,7 @@ Welcome to the Algo wiki!
 
 ### Given two strings s1 and s2, write a function to find if s2 is an anagram of s1.
 
-#Example 1:
+# Example 1:
 ```
 Input: s1 = "abcde", s2 = "dcbae"
 Output: true
