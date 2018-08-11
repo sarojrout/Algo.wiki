@@ -1,6 +1,8 @@
 Welcome to the Algo wiki!
 
-# Given two strings s1 and s2, write a function to find if s2 is an anagram of s1.
+# Anagram
+
+Given two strings s1 and s2, write a function to find if s2 is an anagram of s1.
 
 ### Example 1:
 ```
@@ -13,7 +15,9 @@ Input: s1 = "abc", s2 = "def"
 Output: false
 
 ```
-# Given a matrix of m x n elements (m rows, n columns), return all elements of the matrix in spiral order.
+# Spiral Matrix
+
+Given a matrix of m x n elements (m rows, n columns), return all elements of the matrix in spiral order.
 
 ### Example :
 ```
@@ -26,7 +30,8 @@ Input:
 Output: [1,2,3,6,9,8,7,4,5]
 ```
 
-# Given an array of numbers, write a function to move all 0's to the end of it while maintaining the relative order of the non-zero elements.
+# Move Zeroes
+Given an array of numbers, write a function to move all 0's to the end of it while maintaining the relative order of the non-zero elements.
 
 ### Example:
 ```
