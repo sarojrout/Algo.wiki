@@ -100,6 +100,15 @@ Given a string array words, find the maximum value of length(word[i]) * length(w
 ### Example1
 
 ```
+Input: ["abcw","baz","foo","bar","xtfn","abcdef"]
+Output: 16 
+Explanation: The two words can be "abcw", "xtfn".
+```
+### Example 2
+```
+Input: ["a","aa","aaa","aaaa"]
+Output: 0 
+Explanation: No such pair of words.
 ```
 ### Check for balanced parentheses in an expression
 
