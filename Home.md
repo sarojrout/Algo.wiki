@@ -38,7 +38,8 @@ Given an array of numbers, write a function to move all 0's to the end of it whi
 Input: [0,1,0,2,5,0,0,6,8]
 Output: [1,2,5,6,8,0,0,0,0]
 ```
-# Find a pair of numbers fro an array whose sum is equal to the target which is also present in that array
+# Two Sum
+Find a pair of numbers fro an array whose sum is equal to the target which is also present in that array
 
 ### Example:
 ```
