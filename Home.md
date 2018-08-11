@@ -48,12 +48,11 @@ Find a pair of numbers fro an array whose sum is equal to the target which is al
 Input: [3,4,6,7,8,9,14], target = 14
 Output: [6,8]
 ```
-# Given two sequences, find the length of longest subsequence present in both of them
+# Longest Subsequence
+Given two sequences, find the length of longest subsequence present in both of them
 
 ### Example 1:
 ```
-
-
 Input: s1="AGGTAB", s2="GXTXAYB" 
 Output: 4
 ```
@@ -63,17 +62,18 @@ Input: s1="ABGTYE", s2="AGDYRP"
 Output: 3
 
 ```
-### Write a program to print all the LEADERS in the array. 
+# LEADERS in the array
+Write a program to print all the LEADERS in the array. 
 Note - An element is leader if it is greater than all the elements to its right side. And the rightmost element is always a leader.
 
-# Example: 
+### Example: 
 ```
 input: [16, 15, 4, 3, 14, 2,7], 
 Output: [16, 15, 14, 7]
 ```
-### Find the maximum difference in an array
+# Find the maximum difference in an array
 
-# Example:
+### Example:
 ```
 input: [12, 27, 3, 2, 6, 4]
 Output: 25
