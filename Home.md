@@ -89,3 +89,8 @@ output: [5->4->6->7]
 input: [4->5->6->7]
 output: [7->6->5->4]
 ```
+### Check for balanced parentheses in an expression
+
+Given a string containing just the characters '(', ')', '{', '}', '[' and ']', determine if the input string is valid.
+
+The brackets must close in the correct order, "()" and "()[]{}" are all valid but "(]" and "([)]" are not.
