@@ -78,6 +78,13 @@ Output: [16, 15, 14, 7]
 input: [12, 27, 3, 2, 6, 4]
 Output: 25
 ```
+# Find the minimum difference in an array
+
+### Example:
+```
+input: [2,4,5,7,9]
+Output: 1
+```
 
 # Remove duplicate nodes from a Linked List.
 
