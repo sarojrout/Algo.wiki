@@ -75,7 +75,7 @@ input: [12, 27, 3, 2, 6, 4]
 Output: 25
 ```
 
-### Given a linked list, determine if it has a cycle in it.
+### Remove duplicate nodes from a Linked List.
 
 # Example:
 ```
