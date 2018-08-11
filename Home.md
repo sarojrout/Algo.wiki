@@ -7,15 +7,15 @@ Welcome to the Algo wiki!
 Input: s1 = "abcde", s2 = "dcbae"
 Output: true
 ```
-Example 2:
+# Example 2:
 ```
 Input: s1 = "abc", s2 = "def"
 Output: false
 
 ```
-Given a matrix of m x n elements (m rows, n columns), return all elements of the matrix in spiral order.
+### Given a matrix of m x n elements (m rows, n columns), return all elements of the matrix in spiral order.
 
-Example :
+# Example :
 ```
 Input:
 [
@@ -26,43 +26,43 @@ Input:
 Output: [1,2,3,6,9,8,7,4,5]
 ```
 
-Given an array nums, write a function to move all 0's to the end of it while maintaining the relative order of the non-zero elements.
+### Given an array nums, write a function to move all 0's to the end of it while maintaining the relative order of the non-zero elements.
 
-Example:
+# Example:
 ```
 
 
 Input: [0,1,0,2,5,0,0,6,8]
 Output: [1,2,5,6,8,0,0,0,0]
 ```
-Find a pair of numbers fro an array whose sum is equal to the target which is also present in that array
+### Find a pair of numbers fro an array whose sum is equal to the target which is also present in that array
 
-Example:
+# Example:
 ```
 
 
 Input: [3,4,6,7,8,9,14], target = 14
 Output: [6,8]
 ```
-Given two sequences, find the length of longest subsequence present in both of them
+### Given two sequences, find the length of longest subsequence present in both of them
 
-Example 1:
+# Example 1:
 ```
 
 
 Input: s1="AGGTAB", s2="GXTXAYB" 
 Output: 4
 ```
-Example 2:
+# Example 2:
 ```
 Input: s1="ABGTYE", s2="AGDYRP" 
 Output: 3
 
 ```
-Write a program to print all the LEADERS in the array. 
+### Write a program to print all the LEADERS in the array. 
 Note - An element is leader if it is greater than all the elements to its right side. And the rightmost element is always a leader.
 
-Example: 
+# Example: 
 ```
 input: [16, 15, 4, 3, 14, 2,7], 
 Output: [16, 15, 14, 7]
@@ -75,5 +75,5 @@ input: [12, 27, 3, 2, 6, 4]
 Output: 25
 ```
 
-Given a linked list, determine if it has a cycle in it.
+### Given a linked list, determine if it has a cycle in it.
 
